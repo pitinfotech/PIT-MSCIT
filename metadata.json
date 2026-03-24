@@ -1,0 +1,7 @@
+{
+  "name": "Pritam Institute MSCIT Counselor",
+  "description": "A professional AI counselor for MSCIT course inquiries at Pritam Institute of Technology, featuring real-time voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
